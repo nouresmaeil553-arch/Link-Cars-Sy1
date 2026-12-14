@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-paper text-ink; font-feature-settings: "tnum"; }
+:focus-visible { outline: 2px solid #0B4D26; outline-offset: 1px; }
+@layer components {
+  .btn { @apply rounded-xl bg-brand px-4 py-3 text-sm font-bold text-white; }
+  .btn-o { @apply rounded-xl border border-brand bg-white px-4 py-3 text-sm font-semibold text-brand; }
+  .btn-wa { @apply w-full rounded-xl bg-brand px-4 py-3.5 text-base font-bold text-white; }
+  .inp { @apply w-full rounded-xl border border-line bg-white p-3 text-sm text-ink; }
+  .lbl { @apply mb-1 block text-xs text-gray-600; }
+  .card { @apply overflow-hidden rounded-2xl border border-line bg-white; }
+}

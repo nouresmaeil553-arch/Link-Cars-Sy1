@@ -1,0 +1,7 @@
+INSERT INTO cars (listing_type,status,make,model,trim,manufacture_year,registration_year,color,fuel_type,transmission,engine_size,mileage_km,paint_status,customs_status,governorate,transfer_type,price_usd,is_negotiable,accepts_trade,rent_daily_usd,rent_weekly_usd,rent_monthly_usd,notes) VALUES
+('sale','available','كيا','ريو','LX',2018,2019,'أبيض','بنزين','أوتوماتيك','1.4',92000,'خالية','مجمركة لوحات سورية','دمشق','فراغ محكمة',6500,true,true,NULL,NULL,NULL,'سيارة نظيفة جداً، صيانة دورية'),
+('sale','available','هيونداي','اكسنت','GL',2016,2016,'فضي','بنزين','عادي','1.6',135000,'زنار','مجمركة لوحات سورية','حلب','وكالة كاتب بالعدل',5200,true,false,NULL,NULL,NULL,'محرك وجير ممتازان'),
+('sale','reserved','تويوتا','كورولا','XLI',2012,2013,'رمادي','بنزين','أوتوماتيك','1.8',168000,'سقف خالي','إدخال','اللاذقية','فراغ محكمة',8900,false,true,NULL,NULL,NULL,'مكيف بارد، فرش جلد'),
+('sale','available','كيا','سبورتاج','EX',2015,2016,'أسود','بنزين','أوتوماتيك','2.0',120000,'بخ تجميلي','مجمركة لوحات سورية','حمص','عقد بيع مؤقت',11500,true,true,NULL,NULL,NULL,'دفع رباعي، فتحة سقف'),
+('rent','available','هيونداي','النترا','GLS',2019,2019,'أبيض','بنزين','أوتوماتيك','1.6',70000,'خالية','مجمركة لوحات سورية','دمشق',NULL,NULL,false,false,35,200,650,'متوفرة مع أو بدون سائق'),
+('rent','available','تويوتا','هايس','فان 14 راكب',2017,2017,'أبيض','ديزل','عادي','2.5',150000,'زنار','مجمركة لوحات سورية','حلب',NULL,NULL,false,false,60,350,1100,'مناسبة للرحلات والعائلات');

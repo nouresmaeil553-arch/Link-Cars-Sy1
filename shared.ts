@@ -1,0 +1,22 @@
+export const WA = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '963996134918';
+export const OFFICE = process.env.NEXT_PUBLIC_OFFICE_NAME || 'Link Cars Sy';
+export const PRE = 'قسم السيارات - Link Cars Sy';
+export const GOV = ['دمشق','ريف دمشق','حلب','حمص','حماة','اللاذقية','طرطوس','إدلب','درعا','السويداء','دير الزور','الرقة','الحسكة','القنيطرة'];
+export const PAINT = ['خالية','زنار','سقف خالي','بخ تجميلي','قص'];
+export const CUS = ['مجمركة لوحات سورية','إدخال','غير مجمركة'];
+export const FUEL = ['بنزين','ديزل','هايبرد','كهرباء'];
+export const TRANS = ['أوتوماتيك','عادي'];
+export const TRANSFER = ['فراغ محكمة','وكالة كاتب بالعدل','عقد بيع مؤقت'];
+export type Img = { url: string; thumb_url: string; key: string; thumb_key: string; order: number };
+export type Car = {
+  id: number; ref_code: number; listing_type: 'sale'|'rent'|'both'; status: 'available'|'reserved'|'sold';
+  make: string; model: string; trim?: string; manufacture_year?: number; registration_year?: number; color?: string;
+  fuel_type?: string; transmission?: string; engine_size?: string; mileage_km?: number; paint_status?: string;
+  customs_status?: string; governorate?: string; transfer_type?: string; price_usd?: number | null;
+  is_negotiable: boolean; accepts_trade: boolean; rent_daily_usd?: number | null; rent_weekly_usd?: number | null;
+  rent_monthly_usd?: number | null; notes?: string; images: Img[]; created_at: string; updated_at: string;
+};
+export const norm = (s: unknown) => String(s ?? '').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064B-\u0652]/g,'');
+export const waLink = (t: string) => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+export const money = (n: unknown) => '$' + Number(n).toLocaleString('en');
+export const carName = (c: Car) => `${c.make} ${c.model} ${c.manufacture_year ?? ''}`.trim();
